@@ -153,4 +153,3 @@ This project is strictly for **educational purposes only**. It does **not** prov
 
 
 **Author**: Riddhie Sengar
-**Purpose**: Internship Take‑Home Assignment
